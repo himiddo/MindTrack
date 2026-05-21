@@ -56,7 +56,7 @@ MindTrack/
 
 - Node.js v18 or later — https://nodejs.org
 - npm (comes with node)
-
+-
 ### 1. Install dependencies
 
 Open two terminals, one in `backend/` and one in `frontend/`.
