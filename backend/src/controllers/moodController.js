@@ -197,4 +197,4 @@ function parseEntry(entry) {
   return { ...entry, tags: JSON.parse(entry.tags || '[]') };
 }
 
-module.exports = { getEntries, createEntry, updateEntry, deleteEntry, getDashboard };
+module.exports = { getEntries, createEntry, updateEntry, deleteEntry, getDashboard, generateInsight };
